@@ -1,4 +1,4 @@
-# 🔎 Namecheck Desktop
+<img width="1919" height="1061" alt="image" src="https://github.com/user-attachments/assets/664e82d2-c2a4-48b6-add4-d28b1a8b2877" /># 🔎 Namecheck Desktop
 
 Десктопная программа на Python (Tkinter) для поиска свободных читаемых юзернеймов в Telegram (5–6 букв), автоматического создания каналов под них и выставления лотов на FunPay.
 
@@ -89,6 +89,8 @@ python -m pytest -q
 
 Также можно поддержать материально (**только USDT в сети TON**, мин. 1 USDT):
 * **USDT (TON):** `UQDjkANKxnf-vl_PYQvVWsyfVyAo29DlzAy6SLmPakSZ4K-i`
+* **Lolzteam (перевод на маркет):** [kseich_k1zz](https://lolz.team/members/10290548/)
+
 
 <img src="qr.png" width="220" alt="QR-код USDT (TON)">
 
