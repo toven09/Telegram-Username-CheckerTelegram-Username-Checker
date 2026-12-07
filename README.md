@@ -91,4 +91,4 @@ python -m pytest -q
 * **USDT (TON):** `UQDjkANKxnf-vl_PYQvVWsyfVyAo29DlzAy6SLmPakSZ4K-i`
 
 <img src="qr.png" width="220" alt="QR-код USDT (TON)">
-```[cite: 2, 3]
+
