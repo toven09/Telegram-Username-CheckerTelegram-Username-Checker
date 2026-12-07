@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    env_file: server.env
+    environment:
+      DATA_DIR: /app/data
+    command: ["python", "server.py", "--loop"]
+    volumes:
+      - namecheck-server-data:/app/data
+    restart: "no"
+    stop_grace_period: 150s
+volumes:
+  namecheck-server-data:

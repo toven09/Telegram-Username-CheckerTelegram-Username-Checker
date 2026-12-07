@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+    env_file: .env
+    environment:
+      DATA_DIR: /app/data
+    volumes:
+      - namecheck-data:/app/data
+    # A completed channel limit must not be reset by an automatic restart.
+    restart: "no"
+    stop_grace_period: 150s
+volumes:
+  namecheck-data:
